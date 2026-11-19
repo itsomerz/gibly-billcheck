@@ -23,6 +23,47 @@
 
 export const BLOG_POSTS = [
   {
+    slug: "understanding-administration-charges",
+    title: "Understanding Administration Charges on Your Energy Bill",
+    description:
+      "Learn about administration charges on your Alberta energy bill and what they mean for your budget.",
+    publishedAt: "2026-11-19",
+    tags: ["energy bill", "Alberta", "administration charges"],
+    blocks: [
+      {
+        type: "p",
+        text:
+          "Administration charges are a common part of your Alberta energy bill, but understanding them is crucial to managing your overall energy costs. These charges are typically included in both electricity and natural gas bills.",
+      },
+      { type: "h2", text: "What Are Administration Charges?" },
+      {
+        type: "p",
+        text:
+          "**Administration charges** cover the costs that energy retailers incur to maintain customer accounts, process billing, and provide customer service. They are typically a fixed charge that appears monthly on your bill, regardless of your actual energy consumption.",
+      },
+      { type: "h2", text: "How They Affect Your Bill" },
+      {
+        type: "ul",
+        items: [
+          "These charges are separate from the energy supply and distribution costs.",
+          "They can vary by retailer, so it's essential to compare them when choosing a plan.",
+          "The charges are usually fixed, making them predictable each month.",
+        ],
+      },
+      {
+        type: "p",
+        text:
+          "While the amount may seem minor compared to other charges, it's important to consider administration charges when budgeting for your energy costs. Over a year, even small monthly charges can add up.",
+      },
+      {
+        type: "cta",
+        text: null,
+        href: "/rates",
+        label: "Compare your energy rate on BillZap now to make sure you're on the best plan for your needs.",
+      },
+    ],
+  },
+  {
     slug: "decoding-delivery-charges-alberta-bill",
     title: "Decoding Delivery Charges on Your Alberta Energy Bill",
     description:
