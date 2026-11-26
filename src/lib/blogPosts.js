@@ -23,6 +23,47 @@
 
 export const BLOG_POSTS = [
   {
+    slug: "energy-consumption-charges-alberta",
+    title: "Understanding Energy Consumption Charges in Alberta",
+    description:
+      "A detailed guide to understanding energy consumption charges on your Alberta bill.",
+    publishedAt: "2026-11-26",
+    tags: ["energy bills", "consumption charges", "alberta"],
+    blocks: [
+      {
+        type: "p",
+        text:
+          "Energy consumption charges are a significant part of your Alberta utility bill, and understanding them can help you make informed decisions about your energy use and costs. In this post, we'll break down these charges and clarify what you're really paying for.",
+      },
+      { type: "h2", text: "What Are Energy Consumption Charges?" },
+      {
+        type: "p",
+        text:
+          "Energy consumption charges represent the cost of the actual electricity or gas you use. These are calculated based on your **kilowatt-hour (kWh)** for electricity or **gigajoule (GJ)** for natural gas usage. This rate can vary depending on whether you are on a **fixed** or **variable** plan.",
+      },
+      { type: "h2", text: "How Are These Charges Calculated?" },
+      {
+        type: "ul",
+        items: [
+          "Your usage is tracked through your meter, which records your energy consumption over a billing period.",
+          "You are billed for the amount of energy consumed at the rate specified in your plan.",
+          "Different plans may include additional fees or tiered rates, where the first set amount of energy is charged at one rate, and excess consumption is charged at a higher rate.",
+        ],
+      },
+      {
+        type: "p",
+        text:
+          "It's vital to compare both the rates and the terms of a plan before making a decision. This is where tools like BillZap can help you understand how differences in rates can affect your total bill.",
+      },
+      {
+        type: "cta",
+        text: null,
+        href: "/rates",
+        label: "Compare your rate on BillZap to ensure you're on the right plan for your needs.",
+      },
+    ],
+  },
+  {
     slug: "understanding-administration-charges",
     title: "Understanding Administration Charges on Your Energy Bill",
     description:
