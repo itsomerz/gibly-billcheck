@@ -23,6 +23,47 @@
 
 export const BLOG_POSTS = [
   {
+    slug: "seasonal-changes-energy-bill",
+    title: "How Seasonal Changes Impact Your Alberta Energy Bill",
+    description:
+      "Explore how seasonal variations affect your energy costs in Alberta and learn to manage your bills effectively.",
+    publishedAt: "2026-12-04",
+    tags: ["energy costs", "seasonal changes", "alberta"],
+    blocks: [
+      {
+        type: "p",
+        text:
+          "Alberta's energy bills often fluctuate with the changing seasons. Factors like weather and daylight hours can significantly influence your overall costs. Understanding these variations can help you anticipate changes in your energy bill throughout the year. This post will explore how these seasonal changes impact your energy bill and what you can keep an eye on.",
+      },
+      { type: "h2", text: "Understanding Seasonal Energy Consumption" },
+      {
+        type: "p",
+        text:
+          "In Alberta, **winter months** tend to increase energy consumption due to heating needs. As temperatures drop, households and businesses rely more on electricity and gas for warmth. In contrast, **summer months** might see a spike in electricity usage due to air conditioning.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Higher heating costs in winter due to prolonged use of furnaces and heaters.",
+          "Potential increase in summer bills from air conditioning and cooling appliances.",
+          "Variations in daylight hours affecting lighting requirements.",
+        ],
+      },
+      { type: "h2", text: "Managing Your Energy Costs Year-Round" },
+      {
+        type: "p",
+        text:
+          "While you can't control the weather, you can manage how these changes affect your energy bills. Consider energy-efficient appliances, smart thermostats, and regular maintenance of heating and cooling systems to moderate your energy consumption. Additionally, being aware of your usage patterns and adjusting habits accordingly can lead to significant savings.",
+      },
+      {
+        type: "cta",
+        text: null,
+        href: "/rates",
+        label: "Compare your energy rate on BillZap to find out how seasonal changes may impact your bill.",
+      },
+    ],
+  },
+  {
     slug: "energy-consumption-charges-alberta",
     title: "Understanding Energy Consumption Charges in Alberta",
     description:
