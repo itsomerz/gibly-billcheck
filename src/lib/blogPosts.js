@@ -23,6 +23,48 @@
 
 export const BLOG_POSTS = [
   {
+    slug: "balancing-pool-charges-explained",
+    title: "Decoding Balancing Pool Charges on Your Alberta Energy Bill",
+    description:
+      "Discover what Balancing Pool charges are and how they affect your Alberta energy bill.",
+    publishedAt: "2026-12-11",
+    tags: ["alberta", "energy bill", "balancing pool"],
+    blocks: [
+      { type: "h2", text: "What is the Balancing Pool?" },
+      {
+        type: "p",
+        text:
+          "In Alberta's deregulated electricity market, the **Balancing Pool** plays a unique role by managing specific contracts and overseeing electricity costs. This organization was created to help stabilize the market and manage certain financial responsibilities.",
+      },
+      { type: "h2", text: "Why Are Balancing Pool Charges on My Bill?" },
+      {
+        type: "p",
+        text:
+          "Customers might notice a charge on their electricity bill related to the **Balancing Pool**. This charge can vary depending on market conditions and is used to cover costs associated with unsold electricity from Power Purchase Arrangements (PPAs) and other financial operations.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Covers costs of unsold electricity from PPAs",
+          "Supplemented by government when necessary",
+          "Varies based on market conditions",
+        ],
+      },
+      { type: "h2", text: "Impact of Balancing Pool Charges" },
+      {
+        type: "p",
+        text:
+          "Understanding the impact of these charges can help you better manage your energy bills. While they are typically a small portion of your bill, these charges can fluctuate with changes in the electricity market and government decisions.",
+      },
+      {
+        type: "cta",
+        text: "See how Balancing Pool charges affect your bill. Compare your rate with others in Alberta, and ensure you're making the most informed choices.",
+        href: "/rates",
+        label: "Compare Rates Now",
+      },
+    ],
+  },
+  {
     slug: "seasonal-changes-energy-bill",
     title: "How Seasonal Changes Impact Your Alberta Energy Bill",
     description:
