@@ -23,6 +23,48 @@
 
 export const BLOG_POSTS = [
   {
+    slug: "carbon-tax-alberta-energy-bill",
+    title: "Understanding Carbon Tax on Your Alberta Energy Bill",
+    description:
+      "Learn how carbon tax affects your energy bill in Alberta and what it means for your costs.",
+    publishedAt: "2026-12-17",
+    tags: ["carbon tax", "alberta energy", "energy bill"],
+    blocks: [
+      {
+        type: "p",
+        text:
+          "In Alberta, you may notice a charge on your energy bill labeled as the **Carbon Tax**. This is a government-imposed tax aimed at reducing carbon emissions by making fossil fuels more expensive, thereby encouraging the use of cleaner energy sources.",
+      },
+      { type: "h2", text: "Why Does Carbon Tax Exist?" },
+      {
+        type: "p",
+        text:
+          "The purpose behind the carbon tax is to reduce greenhouse gas emissions, which contribute to climate change. By adding a cost to products that emit carbon dioxide when used, the government hopes to incentivize both individuals and businesses to lower their carbon footprints.",
+      },
+      { type: "h2", text: "How Is the Carbon Tax Calculated?" },
+      {
+        type: "ul",
+        items: [
+          "The carbon tax is applied based on the amount of fuel consumed. This means the more energy you use, the higher your carbon tax will be.",
+          "Each type of fuel has a different emission factor, which affects how much carbon tax is charged for that fuel.",
+          "For natural gas, which is commonly used for heating, the tax is calculated per gigajoule (GJ) consumed.",
+        ],
+      },
+      { type: "h2", text: "Impact on Your Energy Bill" },
+      {
+        type: "p",
+        text:
+          "The carbon tax can significantly influence your total energy costs, especially during peak usage months such as winter. Understanding this cost can help you manage your energy use more effectively.",
+      },
+      {
+        type: "cta",
+        text: "Want to see how your current rate compares to others considering these charges?",
+        href: "/rates",
+        label: "Compare Your Rate on BillZap",
+      },
+    ],
+  },
+  {
     slug: "balancing-pool-charges-explained",
     title: "Decoding Balancing Pool Charges on Your Alberta Energy Bill",
     description:
